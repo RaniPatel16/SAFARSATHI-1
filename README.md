@@ -1,71 +1,71 @@
 # ✈️ SafarSaathi
 
-SafarSaathi is a React Native travel application designed to help users search for flights, select a flight, enter passenger information, and save booking details.
+## Travel & Flight Booking Application
 
-The project currently includes a React Native mobile application connected to a Node.js/Express backend and MongoDB Atlas database.
+SafarSaathi is a React Native travel application that provides a basic flight booking workflow. Users can search for flights, select a flight, enter passenger details, save the booking to MongoDB Atlas, and view their saved bookings in the My Trips section.
+
+The project is built with a React Native frontend, Node.js/Express backend, and MongoDB Atlas database.
 
 ---
 
 ## 📱 Introduction
 
-SafarSaathi currently provides these 6 main features:
+SafarSaathi currently provides 6 main features:
 
 1. ✈️ **Flight Search**  
    Users can search for available flights.
 
 2. 🛫 **Available Flights**  
-   The application displays available flights with airline, flight number, route, timing, and price.
+   Displays airline, flight number, route, timing, and price.
 
 3. 🎫 **Flight Selection**  
    Users can select a flight and continue to passenger details.
 
 4. 👤 **Passenger Information**  
-   Users can enter passenger name, email address, and phone number.
+   Users can enter passenger name, email, and phone number.
 
 5. 💾 **Booking Storage**  
-   Passenger and selected flight information is sent to the backend and stored in MongoDB Atlas.
+   Booking information is sent to the backend and stored in MongoDB Atlas.
 
 6. 🧳 **My Trips**  
-   Users can view their saved bookings retrieved from the backend.
+   Users can retrieve and view their saved bookings.
 
 ---
 
-# 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-## Frontend
+### Frontend
 
 - React Native
 - Expo
 - Expo Router
-- JavaScript / TypeScript
+- TypeScript
 - React Hooks
 - Fetch API
 
-## Backend
+### Backend
 
 - Node.js
 - Express.js
-- CORS
 - Mongoose
+- CORS
 - dotenv
 
-## Database
+### Database
 
 - MongoDB Atlas
 
 ---
 
-# 🏗️ Project Architecture
-
-The current application follows this architecture:
+## 🏗️ Project Architecture
 
 ```text
-React Native Mobile App
-        │
-        │ HTTP Requests
-        ▼
-Node.js + Express Backend
-        │
-        │ Mongoose
-        ▼
+React Native App
+       │
+       │ Fetch API
+       ▼
+Node.js + Express
+       │
+       │ Mongoose
+       ▼
 MongoDB Atlas
